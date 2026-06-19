@@ -1,0 +1,11 @@
+C:\Users\s\source\repos\L'Italiano Pizza\bin\Debug\L'Italiano Pizza.exe.config
+C:\Users\s\source\repos\L'Italiano Pizza\bin\Debug\L'Italiano Pizza.exe
+C:\Users\s\source\repos\L'Italiano Pizza\bin\Debug\L'Italiano Pizza.pdb
+C:\Users\s\source\repos\L'Italiano Pizza\obj\Debug\L'Italiano Pizza.csproj.AssemblyReference.cache
+C:\Users\s\source\repos\L'Italiano Pizza\obj\Debug\L_Italiano_Pizza.Form1.resources
+C:\Users\s\source\repos\L'Italiano Pizza\obj\Debug\L_Italiano_Pizza.Properties.Resources.resources
+C:\Users\s\source\repos\L'Italiano Pizza\obj\Debug\L'Italiano Pizza.csproj.GenerateResource.cache
+C:\Users\s\source\repos\L'Italiano Pizza\obj\Debug\L'Italiano Pizza.csproj.CoreCompileInputs.cache
+C:\Users\s\source\repos\L'Italiano Pizza\obj\Debug\L'Italiano Pizza.exe
+C:\Users\s\source\repos\L'Italiano Pizza\obj\Debug\L'Italiano Pizza.pdb
+C:\Users\s\source\repos\L'Italiano Pizza\obj\Debug\L'Italiano Pizza.exe.config
